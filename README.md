@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="James O'Hagan: browser games, everyday tools and generative art" width="100%">
 
-<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-34-7c5cbf?style=for-the-badge"></a>
+<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-37-7c5cbf?style=for-the-badge"></a>
 <a href="https://bigo47025.github.io/project-roadmap/"><img alt="Project roadmap" src="https://img.shields.io/badge/Project_roadmap-open-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 <img alt="Based in Greater Cincinnati" src="https://img.shields.io/badge/Greater_Cincinnati-c9a25a?style=for-the-badge">
 
@@ -71,6 +71,18 @@ I build small, polished things that run right in the browser: arcade games, budg
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/bengals-playoff-tracker/"><img src="assets/thumbs/bengals-playoff-tracker.jpg" width="220" alt="Bengals Playoff Picture"></a><br><a href="https://bigo47025.github.io/bengals-playoff-tracker/"><b>Bengals Playoff Picture</b></a><br><sub>Fan-made Bengals 2026 playoff picture: AFC seeds and the North race, computed from scores.</sub><br><sub><a href="https://bigo47025.github.io/bengals-playoff-tracker/">Live</a> · <a href="https://github.com/Bigo47025/bengals-playoff-tracker">Code</a></sub></td>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/greendale-flock-watch/"><img src="assets/thumbs/greendale-flock-watch.jpg" width="220" alt="Greendale Flock Watch"></a><br><a href="https://bigo47025.github.io/greendale-flock-watch/"><b>Greendale Flock Watch</b></a><br><sub>Neutral, sourced look at license plate reader cameras near Greendale, IN, with a records guide.</sub><br><sub><a href="https://bigo47025.github.io/greendale-flock-watch/">Live</a> · <a href="https://github.com/Bigo47025/greendale-flock-watch">Code</a></sub></td>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/project-roadmap/"><img src="assets/thumbs/project-roadmap.jpg" width="220" alt="Project Roadmap"></a><br><a href="https://bigo47025.github.io/project-roadmap/"><b>Project Roadmap</b></a><br><sub>Live dashboard of these public projects: categories, milestones, filters and search.</sub><br><sub><a href="https://bigo47025.github.io/project-roadmap/">Live</a> · <a href="https://github.com/Bigo47025/project-roadmap">Code</a></sub></td>
+</tr>
+</table>
+
+## Career toolkit
+
+<sub>Free tools for job seekers: no sign-up, no ads, nothing leaves your browser.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/job-finder-extension/"><img src="assets/thumbs/job-finder-extension.jpg" width="220" alt="Job Finder Extension"></a><br><a href="https://bigo47025.github.io/job-finder-extension/"><b>Job Finder Extension</b></a><br><sub>Browser extension for Chrome, Edge and Firefox: on a job posting, one-click searches for similar jobs on the big boards.</sub><br><sub><a href="https://bigo47025.github.io/job-finder-extension/">Live</a> · <a href="https://github.com/Bigo47025/job-finder-extension">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/job-post-decoder/"><img src="assets/thumbs/job-post-decoder.jpg" width="220" alt="Job Post Decoder"></a><br><a href="https://bigo47025.github.io/job-post-decoder/"><b>Job Post Decoder</b></a><br><sub>Paste a job description: must-haves vs nice-to-haves, skills, keywords to mirror, things worth asking about, and pay.</sub><br><sub><a href="https://bigo47025.github.io/job-post-decoder/">Live</a> · <a href="https://github.com/Bigo47025/job-post-decoder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/interview-prep-cards/"><img src="assets/thumbs/interview-prep-cards.jpg" width="220" alt="Interview Prep Cards"></a><br><a href="https://bigo47025.github.io/interview-prep-cards/"><b>Interview Prep Cards</b></a><br><sub>104 interview questions by category and role, a STAR answer builder, a practice timer and saved answers.</sub><br><sub><a href="https://bigo47025.github.io/interview-prep-cards/">Live</a> · <a href="https://github.com/Bigo47025/interview-prep-cards">Code</a></sub></td>
 </tr>
 </table>
 
