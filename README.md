@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="James O'Hagan: browser games, everyday tools and generative art" width="100%">
 
-<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-31-7c5cbf?style=for-the-badge"></a>
+<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-34-7c5cbf?style=for-the-badge"></a>
 <a href="https://bigo47025.github.io/project-roadmap/"><img alt="Project roadmap" src="https://img.shields.io/badge/Project_roadmap-open-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 <img alt="Based in Greater Cincinnati" src="https://img.shields.io/badge/Greater_Cincinnati-c9a25a?style=for-the-badge">
 
@@ -111,6 +111,11 @@ I build small, polished things that run right in the browser: arcade games, budg
 <tr>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy/"><img src="assets/thumbs/cosmic-cowboy.jpg" width="220" alt="Cosmic Cowboy"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy/"><b>Cosmic Cowboy</b></a><br><sub>Showcase site for Cosmic Cowboy, a Greater Cincinnati brand of homestead dry mixes.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy">Code</a></sub></td>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy-ios/"><img src="assets/thumbs/cosmic-cowboy-ios.jpg" width="220" alt="Cosmic Cowboy for iPhone"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy-ios/"><b>Cosmic Cowboy for iPhone</b></a><br><sub>iPhone-only Cosmic Cowboy app: SwiftUI project plus an installable Home Screen web app.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy-ios/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy-ios">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/"><img src="assets/thumbs/cosmic-cowboy-recipe-matcher.jpg" width="220" alt="Cosmic Cowboy Recipe Matcher"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/"><b>Cosmic Cowboy Recipe Matcher</b></a><br><sub>Paste or photograph a recipe and see which Cosmic Cowboy jars fit. On-device OCR, no upload.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy-recipe-matcher">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/"><img src="assets/thumbs/cosmic-cowboy-flavor-quiz.jpg" width="220" alt="Cosmic Cowboy Flavor Quiz"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/"><b>Cosmic Cowboy Flavor Quiz</b></a><br><sub>Six quick questions to find your Cosmic Cowboy dry-mix jar, with a shareable result card.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy-flavor-quiz/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy-flavor-quiz">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy-gift-box/"><img src="assets/thumbs/cosmic-cowboy-gift-box.jpg" width="220" alt="Cosmic Cowboy Gift Box Builder"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy-gift-box/"><b>Cosmic Cowboy Gift Box Builder</b></a><br><sub>Build a 3, 4 or 6-jar Cosmic Cowboy gift box with a printable gift card and order note.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy-gift-box/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy-gift-box">Code</a></sub></td>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/"><img src="assets/thumbs/dry-mix-recipe-scaler.jpg" width="220" alt="Dry Mix Recipe Scaler"></a><br><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/"><b>Dry Mix Recipe Scaler</b></a><br><sub>Scale a dry-mix recipe by batch, servings or weight, convert units, print jar labels.</sub><br><sub><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/">Live</a> · <a href="https://github.com/Bigo47025/dry-mix-recipe-scaler">Code</a></sub></td>
 </tr>
 <tr>
@@ -119,8 +124,6 @@ I build small, polished things that run right in the browser: arcade games, budg
 <td width="33%"></td>
 </tr>
 </table>
-
-<!-- more Cosmic Cowboy apps get added here -->
 
 ---
 
