@@ -20,6 +20,15 @@ CFO of [Cosmic Cowboy](https://github.com/Bigo47025/cosmic-cowboy), a small dry-
 - **[greendale-flock-watch](https://github.com/Bigo47025/greendale-flock-watch)** — A neutral, sourced look at license plate reader cameras around Greendale, Indiana, with a volunteer-mapped camera map and a public records request template. ([live map](https://bigo47025.github.io/greendale-flock-watch/))
 - **[bengals-playoff-tracker](https://github.com/Bigo47025/bengals-playoff-tracker)** — A fan-made Bengals 2026 playoff picture: a Python script turns game scores into standings and seeds. ([live page](https://bigo47025.github.io/bengals-playoff-tracker/))
 
+## Art
+
+Small tools that run entirely in your browser. Upload a photo or press a button and see the result right away.
+
+- **[dice-mosaic-studio](https://github.com/Bigo47025/dice-mosaic-studio)** — Turn any photo into a dice mosaic with a live preview, dice counts, finished size, rough cost and a CSV grid. ([live app](https://bigo47025.github.io/dice-mosaic-studio/))
+- **[brick-mosaic-maker](https://github.com/Bigo47025/brick-mosaic-maker)** — Photo to brick-style or fuse-bead pattern with a small palette, piece counts and a printable pattern. ([live app](https://bigo47025.github.io/brick-mosaic-maker/))
+- **[ascii-art-studio](https://github.com/Bigo47025/ascii-art-studio)** — Photo or webcam to ASCII and emoji art, with copy and PNG download. ([live app](https://bigo47025.github.io/ascii-art-studio/))
+- **[cosmic-generative-art](https://github.com/Bigo47025/cosmic-generative-art)** — Seeded cosmic cowboy scenes with saucers, mesas and neon skies. New seed, PNG download, shareable links. ([live app](https://bigo47025.github.io/cosmic-generative-art/))
+
 ---
 
 <div align="center">
