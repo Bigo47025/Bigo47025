@@ -1,48 +1,127 @@
 <div align="center">
 
-![James O'Hagan](assets/banner.png)
+<img src="assets/banner.png" alt="James O'Hagan: browser games, everyday tools and generative art" width="100%">
 
-# James O'Hagan
-
-CFO of [Cosmic Cowboy](https://github.com/Bigo47025/cosmic-cowboy), a small dry-mix food brand out of Greater Cincinnati. When I'm not on the books, I'm usually in a game.
-
-[![Greater Cincinnati](https://img.shields.io/badge/Based_in-Greater_Cincinnati-c9a25a?style=flat-square&labelColor=0b0e16)](https://github.com/Bigo47025)
-[![Cosmic Cowboy](https://img.shields.io/badge/CFO-Cosmic_Cowboy-7c5cbf?style=flat-square&labelColor=0b0e16)](https://github.com/Bigo47025/cosmic-cowboy)
-[![PSN Bigo47022](https://img.shields.io/badge/PSN-Bigo47022-3d6ea8?style=flat-square&labelColor=0b0e16)](https://github.com/Bigo47025/gaming)
+<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-31-7c5cbf?style=for-the-badge"></a>
+<a href="https://bigo47025.github.io/project-roadmap/"><img alt="Project roadmap" src="https://img.shields.io/badge/Project_roadmap-open-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<img alt="Based in Greater Cincinnati" src="https://img.shields.io/badge/Greater_Cincinnati-c9a25a?style=for-the-badge">
 
 </div>
 
-## Projects
+I build small, polished things that run right in the browser: arcade games, budget and planning tools, music and art toys, and fan guides. Every project is plain HTML, CSS and JavaScript (plus a little Python and Swift), opens instantly on GitHub Pages, and has a README that explains how it works. I bring the ideas; Grok helps me plan, code and ship them.
 
-- **[gta6-dice-mosaic](https://github.com/Bigo47025/gta6-dice-mosaic)** — A 10,000-die mosaic generator with previews, counts, and a section-by-section build blueprint.
-- **[cosmic-cowboy](https://github.com/Bigo47025/cosmic-cowboy)** — A showcase for Cosmic Cowboy, a Greater Cincinnati homestead-goods brand of dry mixes and laundry.
-- **[gaming](https://github.com/Bigo47025/gaming)** — A small trophy case, including an Elden Ring platinum on PlayStation.
-- **[greendale-flock-watch](https://github.com/Bigo47025/greendale-flock-watch)** — A neutral, sourced look at license plate reader cameras around Greendale, Indiana, with a volunteer-mapped camera map and a public records request template. ([live map](https://bigo47025.github.io/greendale-flock-watch/))
-- **[bengals-playoff-tracker](https://github.com/Bigo47025/bengals-playoff-tracker)** — A fan-made Bengals 2026 playoff picture: a Python script turns game scores into standings and seeds. ([live page](https://bigo47025.github.io/bengals-playoff-tracker/))
+## Featured
 
-## Art
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/budget-tracker/"><img src="assets/thumbs/budget-tracker.jpg" width="260" alt="Budget Tracker"></a><br><a href="https://bigo47025.github.io/budget-tracker/"><b>Budget Tracker</b></a><br><sub>Free, private budget tracker: accounts, budgets, bills, goals, debt payoff, reports, CSV.</sub><br><sub><a href="https://bigo47025.github.io/budget-tracker/">Live</a> · <a href="https://github.com/Bigo47025/budget-tracker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/beat-lab/"><img src="assets/thumbs/beat-lab.jpg" width="260" alt="Beat Lab"></a><br><a href="https://bigo47025.github.io/beat-lab/"><b>Beat Lab</b></a><br><sub>16-step drum machine and synth in the browser. Every sound synthesized, one-click WAV export.</sub><br><sub><a href="https://bigo47025.github.io/beat-lab/">Live</a> · <a href="https://github.com/Bigo47025/beat-lab">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-rodeo/"><img src="assets/thumbs/cosmic-rodeo.jpg" width="260" alt="Cosmic Rodeo"></a><br><a href="https://bigo47025.github.io/cosmic-rodeo/"><b>Cosmic Rodeo</b></a><br><sub>Retro arcade game: defend the ranch and save your cows from UFOs. Keyboard or touch.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-rodeo/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-rodeo">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/fantasy-matchup-lab/"><img src="assets/thumbs/fantasy-matchup-lab.jpg" width="260" alt="Fantasy Matchup Lab"></a><br><a href="https://bigo47025.github.io/fantasy-matchup-lab/"><b>Fantasy Matchup Lab</b></a><br><sub>NFL fantasy start/sit helper: matchup grades, compare, what-if sliders and a trade tool.</sub><br><sub><a href="https://bigo47025.github.io/fantasy-matchup-lab/">Live</a> · <a href="https://github.com/Bigo47025/fantasy-matchup-lab">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/grok-bot-builder/"><img src="assets/thumbs/grok-bot-builder.jpg" width="260" alt="Grok Bot Builder"></a><br><a href="https://bigo47025.github.io/grok-bot-builder/"><b>Grok Bot Builder</b></a><br><sub>Step-by-step planner for an assistant bot: tone, rules, routines, checker, export.</sub><br><sub><a href="https://bigo47025.github.io/grok-bot-builder/">Live</a> · <a href="https://github.com/Bigo47025/grok-bot-builder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/playstation-platinum-guides/"><img src="assets/thumbs/playstation-platinum-guides.jpg" width="260" alt="PlayStation Platinum Guides"></a><br><a href="https://bigo47025.github.io/playstation-platinum-guides/"><b>PlayStation Platinum Guides</b></a><br><sub>Platinum trophy roadmaps for PS4/PS5 games, with missables and an Elden Ring deep dive.</sub><br><sub><a href="https://bigo47025.github.io/playstation-platinum-guides/">Live</a> · <a href="https://github.com/Bigo47025/playstation-platinum-guides">Code</a></sub></td>
+</tr>
+</table>
 
-Small tools that run entirely in your browser. Upload a photo or press a button and see the result right away.
+## Games and fan projects
 
-- **[dice-mosaic-studio](https://github.com/Bigo47025/dice-mosaic-studio)** — Turn any photo into a dice mosaic with a live preview, dice counts, finished size, rough cost and a CSV grid. ([live app](https://bigo47025.github.io/dice-mosaic-studio/))
-- **[brick-mosaic-maker](https://github.com/Bigo47025/brick-mosaic-maker)** — Photo to brick-style or fuse-bead pattern with a small palette, piece counts and a printable pattern. ([live app](https://bigo47025.github.io/brick-mosaic-maker/))
-- **[ascii-art-studio](https://github.com/Bigo47025/ascii-art-studio)** — Photo or webcam to ASCII and emoji art, with copy and PNG download. ([live app](https://bigo47025.github.io/ascii-art-studio/))
-- **[cosmic-generative-art](https://github.com/Bigo47025/cosmic-generative-art)** — Seeded cosmic cowboy scenes with saucers, mesas and neon skies. New seed, PNG download, shareable links. ([live app](https://bigo47025.github.io/cosmic-generative-art/))
+<sub>Unofficial fan projects: no logos, sources listed, not affiliated with the companies named.</sub>
 
-## Games and tools
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-rodeo/"><img src="assets/thumbs/cosmic-rodeo.jpg" width="220" alt="Cosmic Rodeo"></a><br><a href="https://bigo47025.github.io/cosmic-rodeo/"><b>Cosmic Rodeo</b></a><br><sub>Retro arcade game: defend the ranch and save your cows from UFOs. Keyboard or touch.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-rodeo/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-rodeo">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/playstation-platinum-guides/"><img src="assets/thumbs/playstation-platinum-guides.jpg" width="220" alt="PlayStation Platinum Guides"></a><br><a href="https://bigo47025.github.io/playstation-platinum-guides/"><b>PlayStation Platinum Guides</b></a><br><sub>Platinum trophy roadmaps for PS4/PS5 games, with missables and an Elden Ring deep dive.</sub><br><sub><a href="https://bigo47025.github.io/playstation-platinum-guides/">Live</a> · <a href="https://github.com/Bigo47025/playstation-platinum-guides">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/playstation-trophy-case/"><img src="assets/thumbs/playstation-trophy-case.jpg" width="220" alt="PlayStation Trophy Case"></a><br><a href="https://bigo47025.github.io/playstation-trophy-case/"><b>PlayStation Trophy Case</b></a><br><sub>A small PlayStation trophy case, starting with an Elden Ring platinum.</sub><br><sub><a href="https://bigo47025.github.io/playstation-trophy-case/">Live</a> · <a href="https://github.com/Bigo47025/playstation-trophy-case">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/gta6-collectibles-tracker/"><img src="assets/thumbs/gta6-collectibles-tracker.jpg" width="220" alt="GTA 6 Collectibles Tracker"></a><br><a href="https://bigo47025.github.io/gta6-collectibles-tracker/"><b>GTA 6 Collectibles Tracker</b></a><br><sub>Unofficial GTA 6 collectibles tracker: progress rings, filters and a next-best-grab planner.</sub><br><sub><a href="https://bigo47025.github.io/gta6-collectibles-tracker/">Live</a> · <a href="https://github.com/Bigo47025/gta6-collectibles-tracker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/gta6-completion-planner/"><img src="assets/thumbs/gta6-completion-planner.jpg" width="220" alt="GTA 6 Completion Planner"></a><br><a href="https://bigo47025.github.io/gta6-completion-planner/"><b>GTA 6 Completion Planner</b></a><br><sub>Unofficial GTA 6 100% planner: sourced requirements, weighted progress, session planner.</sub><br><sub><a href="https://bigo47025.github.io/gta6-completion-planner/">Live</a> · <a href="https://github.com/Bigo47025/gta6-completion-planner">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/gta6-garage-tracker/"><img src="assets/thumbs/gta6-garage-tracker.jpg" width="220" alt="GTA 6 Garage Tracker"></a><br><a href="https://bigo47025.github.io/gta6-garage-tracker/"><b>GTA 6 Garage Tracker</b></a><br><sub>Unofficial GTA 6 garage tracker: log, scan and wishlist every vehicle.</sub><br><sub><a href="https://bigo47025.github.io/gta6-garage-tracker/">Live</a> · <a href="https://github.com/Bigo47025/gta6-garage-tracker">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/disney-trip-estimator/"><img src="assets/thumbs/disney-trip-estimator.jpg" width="220" alt="Disney Trip Estimator"></a><br><a href="https://bigo47025.github.io/disney-trip-estimator/"><b>Disney Trip Estimator</b></a><br><sub>Unofficial Disney vacation estimator: low, typical and high trip costs with dated sources.</sub><br><sub><a href="https://bigo47025.github.io/disney-trip-estimator/">Live</a> · <a href="https://github.com/Bigo47025/disney-trip-estimator">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/disney-quote-generator/"><img src="assets/thumbs/disney-quote-generator.jpg" width="220" alt="Disney Quote Generator"></a><br><a href="https://bigo47025.github.io/disney-quote-generator/"><b>Disney Quote Generator</b></a><br><sub>Kid-friendly random Disney and Pixar quotes, with themes, favorites and read-aloud.</sub><br><sub><a href="https://bigo47025.github.io/disney-quote-generator/">Live</a> · <a href="https://github.com/Bigo47025/disney-quote-generator">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/disney-who-said-it/"><img src="assets/thumbs/disney-who-said-it.jpg" width="220" alt="Who Said It? Disney Game"></a><br><a href="https://bigo47025.github.io/disney-who-said-it/"><b>Who Said It? Disney Game</b></a><br><sub>Kid-friendly guessing game: who said this short Disney or Pixar line?</sub><br><sub><a href="https://bigo47025.github.io/disney-who-said-it/">Live</a> · <a href="https://github.com/Bigo47025/disney-who-said-it">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/disney-movie-night-picker/"><img src="assets/thumbs/disney-movie-night-picker.jpg" width="220" alt="Disney Movie Night Picker"></a><br><a href="https://bigo47025.github.io/disney-movie-night-picker/"><b>Disney Movie Night Picker</b></a><br><sub>Filter 76 Disney and Pixar films by mood, length, rating and decade, then spin the wheel.</sub><br><sub><a href="https://bigo47025.github.io/disney-movie-night-picker/">Live</a> · <a href="https://github.com/Bigo47025/disney-movie-night-picker">Code</a></sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
-Things that run in your browser: nothing to install.
+## Everyday tools
 
-- **[platinum-guide-generator](https://github.com/Bigo47025/platinum-guide-generator)** — PlayStation platinum trophy guides: roadmaps, missables, an Elden Ring deep dive and a write-your-own-guide mode. Unofficial fan project. ([live app](https://bigo47025.github.io/platinum-guide-generator/))
-- **[disney-trip-estimator](https://github.com/Bigo47025/disney-trip-estimator)** — Pick park, hotel, tickets and food from dropdowns and get a low, typical and high Disney vacation estimate with sources. Unofficial fan project. ([live app](https://bigo47025.github.io/disney-trip-estimator/))
-- **[cosmic-rodeo](https://github.com/Bigo47025/cosmic-rodeo)** — A retro arcade game: a cowboy saves cows from UFOs. Keyboard or touch. ([live app](https://bigo47025.github.io/cosmic-rodeo/))
-- **[cincinnati-explorer](https://github.com/Bigo47025/cincinnati-explorer)** — An interactive map of 488 parks, bridges and landmarks around Cincinnati and Northern Kentucky. ([live app](https://bigo47025.github.io/cincinnati-explorer/))
-- **[beat-lab](https://github.com/Bigo47025/beat-lab)** — A drum machine and synth built entirely from synthesized sound, with .wav export. ([live app](https://bigo47025.github.io/beat-lab/))
-- **[project-roadmap](https://github.com/Bigo47025/project-roadmap)** — A live dashboard of these projects and what is being built next. ([live app](https://bigo47025.github.io/project-roadmap/))
-- **[golf-tracker](https://github.com/Bigo47025/golf-tracker)** — A phone-friendly golf scorecard with stats and an unofficial handicap estimate. ([live app](https://bigo47025.github.io/golf-tracker/))
+<sub>Private by design: your data stays in your own browser.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/budget-tracker/"><img src="assets/thumbs/budget-tracker.jpg" width="220" alt="Budget Tracker"></a><br><a href="https://bigo47025.github.io/budget-tracker/"><b>Budget Tracker</b></a><br><sub>Free, private budget tracker: accounts, budgets, bills, goals, debt payoff, reports, CSV.</sub><br><sub><a href="https://bigo47025.github.io/budget-tracker/">Live</a> · <a href="https://github.com/Bigo47025/budget-tracker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/savings-challenge-maker/"><img src="assets/thumbs/savings-challenge-maker.jpg" width="220" alt="Savings Challenge Maker"></a><br><a href="https://bigo47025.github.io/savings-challenge-maker/"><b>Savings Challenge Maker</b></a><br><sub>Build and track 52-week, envelope, $5-bill and no-spend savings challenges in the browser.</sub><br><sub><a href="https://bigo47025.github.io/savings-challenge-maker/">Live</a> · <a href="https://github.com/Bigo47025/savings-challenge-maker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/fantasy-matchup-lab/"><img src="assets/thumbs/fantasy-matchup-lab.jpg" width="220" alt="Fantasy Matchup Lab"></a><br><a href="https://bigo47025.github.io/fantasy-matchup-lab/"><b>Fantasy Matchup Lab</b></a><br><sub>NFL fantasy start/sit helper: matchup grades, compare, what-if sliders and a trade tool.</sub><br><sub><a href="https://bigo47025.github.io/fantasy-matchup-lab/">Live</a> · <a href="https://github.com/Bigo47025/fantasy-matchup-lab">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/golf-tracker/"><img src="assets/thumbs/golf-tracker.jpg" width="220" alt="Golf Score Tracker"></a><br><a href="https://bigo47025.github.io/golf-tracker/"><b>Golf Score Tracker</b></a><br><sub>Phone-friendly golf scorecard with stats, history and an unofficial handicap estimate.</sub><br><sub><a href="https://bigo47025.github.io/golf-tracker/">Live</a> · <a href="https://github.com/Bigo47025/golf-tracker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/bbq-smoker-planner/"><img src="assets/thumbs/bbq-smoker-planner.jpg" width="220" alt="BBQ Smoker Planner"></a><br><a href="https://bigo47025.github.io/bbq-smoker-planner/"><b>BBQ Smoker Planner</b></a><br><sub>Plan a smoker cook: time ranges, start-by times, wrap and rest, pellets, and a cook log.</sub><br><sub><a href="https://bigo47025.github.io/bbq-smoker-planner/">Live</a> · <a href="https://github.com/Bigo47025/bbq-smoker-planner">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cincinnati-explorer/"><img src="assets/thumbs/cincinnati-explorer.jpg" width="220" alt="Cincinnati Explorer"></a><br><a href="https://bigo47025.github.io/cincinnati-explorer/"><b>Cincinnati Explorer</b></a><br><sub>Interactive map of 488 Cincinnati-area parks, bridges and landmarks from OpenStreetMap.</sub><br><sub><a href="https://bigo47025.github.io/cincinnati-explorer/">Live</a> · <a href="https://github.com/Bigo47025/cincinnati-explorer">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/bengals-playoff-tracker/"><img src="assets/thumbs/bengals-playoff-tracker.jpg" width="220" alt="Bengals Playoff Picture"></a><br><a href="https://bigo47025.github.io/bengals-playoff-tracker/"><b>Bengals Playoff Picture</b></a><br><sub>Fan-made Bengals 2026 playoff picture: AFC seeds and the North race, computed from scores.</sub><br><sub><a href="https://bigo47025.github.io/bengals-playoff-tracker/">Live</a> · <a href="https://github.com/Bigo47025/bengals-playoff-tracker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/greendale-flock-watch/"><img src="assets/thumbs/greendale-flock-watch.jpg" width="220" alt="Greendale Flock Watch"></a><br><a href="https://bigo47025.github.io/greendale-flock-watch/"><b>Greendale Flock Watch</b></a><br><sub>Neutral, sourced look at license plate reader cameras near Greendale, IN, with a records guide.</sub><br><sub><a href="https://bigo47025.github.io/greendale-flock-watch/">Live</a> · <a href="https://github.com/Bigo47025/greendale-flock-watch">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/project-roadmap/"><img src="assets/thumbs/project-roadmap.jpg" width="220" alt="Project Roadmap"></a><br><a href="https://bigo47025.github.io/project-roadmap/"><b>Project Roadmap</b></a><br><sub>Live dashboard of these public projects: categories, milestones, filters and search.</sub><br><sub><a href="https://bigo47025.github.io/project-roadmap/">Live</a> · <a href="https://github.com/Bigo47025/project-roadmap">Code</a></sub></td>
+</tr>
+</table>
+
+## Builder tools
+
+<sub>Plan assistants and prompts before you build them. Unofficial fan projects, not affiliated with xAI or Grok.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/grok-bot-builder/"><img src="assets/thumbs/grok-bot-builder.jpg" width="220" alt="Grok Bot Builder"></a><br><a href="https://bigo47025.github.io/grok-bot-builder/"><b>Grok Bot Builder</b></a><br><sub>Step-by-step planner for an assistant bot: tone, rules, routines, checker, export.</sub><br><sub><a href="https://bigo47025.github.io/grok-bot-builder/">Live</a> · <a href="https://github.com/Bigo47025/grok-bot-builder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/prompt-builder/"><img src="assets/thumbs/prompt-builder.jpg" width="220" alt="Prompt Builder"></a><br><a href="https://bigo47025.github.io/prompt-builder/"><b>Prompt Builder</b></a><br><sub>Build clearer prompts from six fields, with a live preview, a score and templates.</sub><br><sub><a href="https://bigo47025.github.io/prompt-builder/">Live</a> · <a href="https://github.com/Bigo47025/prompt-builder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/bot-team-map/"><img src="assets/thumbs/bot-team-map.jpg" width="220" alt="Bot Team Map"></a><br><a href="https://bigo47025.github.io/bot-team-map/"><b>Bot Team Map</b></a><br><sub>Draw a team of bots and their handoffs as an org chart or flow. Export PNG, SVG or JSON.</sub><br><sub><a href="https://bigo47025.github.io/bot-team-map/">Live</a> · <a href="https://github.com/Bigo47025/bot-team-map">Code</a></sub></td>
+</tr>
+</table>
+
+## Creative and art
+
+<sub>Sound, pixels and generative scenes, all made in code.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/beat-lab/"><img src="assets/thumbs/beat-lab.jpg" width="220" alt="Beat Lab"></a><br><a href="https://bigo47025.github.io/beat-lab/"><b>Beat Lab</b></a><br><sub>16-step drum machine and synth in the browser. Every sound synthesized, one-click WAV export.</sub><br><sub><a href="https://bigo47025.github.io/beat-lab/">Live</a> · <a href="https://github.com/Bigo47025/beat-lab">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-generative-art/"><img src="assets/thumbs/cosmic-generative-art.jpg" width="220" alt="Cosmic Generative Art"></a><br><a href="https://bigo47025.github.io/cosmic-generative-art/"><b>Cosmic Generative Art</b></a><br><sub>Seeded generative art: starfields, saucers, mesas and neon skies. PNG download, share links.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-generative-art/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-generative-art">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/ascii-art-studio/"><img src="assets/thumbs/ascii-art-studio.jpg" width="220" alt="ASCII Art Studio"></a><br><a href="https://bigo47025.github.io/ascii-art-studio/"><b>ASCII Art Studio</b></a><br><sub>Turn a photo or your webcam into ASCII or emoji art. Copy it or save as text or PNG.</sub><br><sub><a href="https://bigo47025.github.io/ascii-art-studio/">Live</a> · <a href="https://github.com/Bigo47025/ascii-art-studio">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/brick-mosaic-maker/"><img src="assets/thumbs/brick-mosaic-maker.jpg" width="220" alt="Brick Mosaic Maker"></a><br><a href="https://bigo47025.github.io/brick-mosaic-maker/"><b>Brick Mosaic Maker</b></a><br><sub>Turn a photo into a brick or fuse-bead pattern with piece counts and a printable plan.</sub><br><sub><a href="https://bigo47025.github.io/brick-mosaic-maker/">Live</a> · <a href="https://github.com/Bigo47025/brick-mosaic-maker">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/dice-mosaic-studio/"><img src="assets/thumbs/dice-mosaic-studio.jpg" width="220" alt="Dice Mosaic Studio"></a><br><a href="https://bigo47025.github.io/dice-mosaic-studio/"><b>Dice Mosaic Studio</b></a><br><sub>Turn any photo into a dice mosaic: live preview, dice counts, size, rough cost, CSV grid.</sub><br><sub><a href="https://bigo47025.github.io/dice-mosaic-studio/">Live</a> · <a href="https://github.com/Bigo47025/dice-mosaic-studio">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/Bigo47025/gta6-dice-mosaic"><img src="assets/thumbs/gta6-dice-mosaic.jpg" width="220" alt="GTA VI Dice Mosaic"></a><br><a href="https://github.com/Bigo47025/gta6-dice-mosaic"><b>GTA VI Dice Mosaic</b></a><br><sub>Python generator for a 10,000-die mosaic: previews, dice counts and a build blueprint PDF.</sub><br><sub><a href="https://github.com/Bigo47025/gta6-dice-mosaic">Code</a></sub></td>
+</tr>
+</table>
+
+## Cosmic Cowboy
+
+<sub>Apps for a small Greater Cincinnati homestead-goods brand.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy/"><img src="assets/thumbs/cosmic-cowboy.jpg" width="220" alt="Cosmic Cowboy"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy/"><b>Cosmic Cowboy</b></a><br><sub>Showcase site for Cosmic Cowboy, a Greater Cincinnati brand of homestead dry mixes.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cosmic-cowboy-ios/"><img src="assets/thumbs/cosmic-cowboy-ios.jpg" width="220" alt="Cosmic Cowboy for iPhone"></a><br><a href="https://bigo47025.github.io/cosmic-cowboy-ios/"><b>Cosmic Cowboy for iPhone</b></a><br><sub>iPhone-only Cosmic Cowboy app: SwiftUI project plus an installable Home Screen web app.</sub><br><sub><a href="https://bigo47025.github.io/cosmic-cowboy-ios/">Live</a> · <a href="https://github.com/Bigo47025/cosmic-cowboy-ios">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/"><img src="assets/thumbs/dry-mix-recipe-scaler.jpg" width="220" alt="Dry Mix Recipe Scaler"></a><br><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/"><b>Dry Mix Recipe Scaler</b></a><br><sub>Scale a dry-mix recipe by batch, servings or weight, convert units, print jar labels.</sub><br><sub><a href="https://bigo47025.github.io/dry-mix-recipe-scaler/">Live</a> · <a href="https://github.com/Bigo47025/dry-mix-recipe-scaler">Code</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/market-day-checklist/"><img src="assets/thumbs/market-day-checklist.jpg" width="220" alt="Market Day Checklist"></a><br><a href="https://bigo47025.github.io/market-day-checklist/"><b>Market Day Checklist</b></a><br><sub>Vendor booth checklist for markets and fairs: templates, phases, weather extras, print.</sub><br><sub><a href="https://bigo47025.github.io/market-day-checklist/">Live</a> · <a href="https://github.com/Bigo47025/market-day-checklist">Code</a></sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<!-- more Cosmic Cowboy apps get added here -->
 
 ---
 
-<div align="center">
-<sub>Greater Cincinnati</sub>
-</div>
+<div align="center"><sub>Every project is MIT licensed. Fan projects are unofficial and not affiliated with Sony Interactive Entertainment, The Walt Disney Company, Rockstar Games or xAI. Made in Greater Cincinnati.</sub></div>
