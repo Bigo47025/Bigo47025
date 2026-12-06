@@ -35,9 +35,9 @@ Things that run in your browser: nothing to install.
 
 - **[platinum-guide-generator](https://github.com/Bigo47025/platinum-guide-generator)** — PlayStation platinum trophy guides: roadmaps, missables, an Elden Ring deep dive and a write-your-own-guide mode. Unofficial fan project. ([live app](https://bigo47025.github.io/platinum-guide-generator/))
 - **[disney-trip-estimator](https://github.com/Bigo47025/disney-trip-estimator)** — Pick park, hotel, tickets and food from dropdowns and get a low, typical and high Disney vacation estimate with sources. Unofficial fan project. ([live app](https://bigo47025.github.io/disney-trip-estimator/))
-- **[cosmic-rodeo](https://github.com/Bigo47025/cosmic-rodeo)** — A retro arcade game: a cowboy saves cows from UFOs. Keyboard or touch. (site still publishing)
-- **[cincinnati-explorer](https://github.com/Bigo47025/cincinnati-explorer)** — An interactive map of 488 parks, bridges and landmarks around Cincinnati and Northern Kentucky. (site still publishing)
-- **[beat-lab](https://github.com/Bigo47025/beat-lab)** — A drum machine and synth built entirely from synthesized sound, with .wav export. (site still publishing)
+- **[cosmic-rodeo](https://github.com/Bigo47025/cosmic-rodeo)** — A retro arcade game: a cowboy saves cows from UFOs. Keyboard or touch. ([live app](https://bigo47025.github.io/cosmic-rodeo/))
+- **[cincinnati-explorer](https://github.com/Bigo47025/cincinnati-explorer)** — An interactive map of 488 parks, bridges and landmarks around Cincinnati and Northern Kentucky. ([live app](https://bigo47025.github.io/cincinnati-explorer/))
+- **[beat-lab](https://github.com/Bigo47025/beat-lab)** — A drum machine and synth built entirely from synthesized sound, with .wav export. ([live app](https://bigo47025.github.io/beat-lab/))
 - **[project-roadmap](https://github.com/Bigo47025/project-roadmap)** — A live dashboard of these projects and what is being built next. ([live app](https://bigo47025.github.io/project-roadmap/))
 - **[golf-tracker](https://github.com/Bigo47025/golf-tracker)** — A phone-friendly golf scorecard with stats and an unofficial handicap estimate. ([live app](https://bigo47025.github.io/golf-tracker/))
 
