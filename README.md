@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="James O'Hagan: browser games, everyday tools and generative art" width="100%">
 
-<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-37-7c5cbf?style=for-the-badge"></a>
+<a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-40-7c5cbf?style=for-the-badge"></a>
 <a href="https://bigo47025.github.io/project-roadmap/"><img alt="Project roadmap" src="https://img.shields.io/badge/Project_roadmap-open-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 <img alt="Based in Greater Cincinnati" src="https://img.shields.io/badge/Greater_Cincinnati-c9a25a?style=for-the-badge">
 
@@ -79,6 +79,11 @@ I build small, polished things that run right in the browser: arcade games, budg
 <sub>Free tools for job seekers: no sign-up, no ads, nothing leaves your browser.</sub>
 
 <table>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/resume-builder/"><img src="assets/thumbs/resume-builder.jpg" width="220" alt="Resume Builder"></a><br><a href="https://bigo47025.github.io/resume-builder/"><b>Resume Builder</b></a><br><sub>100% free resume builder: 5 ATS-friendly templates, live preview, real text PDF and Word export. No sign-up.</sub><br><sub><a href="https://bigo47025.github.io/resume-builder/">Live</a> · <a href="https://github.com/Bigo47025/resume-builder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/cover-letter-builder/"><img src="assets/thumbs/cover-letter-builder.jpg" width="220" alt="Cover Letter Builder"></a><br><a href="https://bigo47025.github.io/cover-letter-builder/"><b>Cover Letter Builder</b></a><br><sub>Guided cover letters with 4 tones, idea starters and templates that match Resume Builder. Real text PDF.</sub><br><sub><a href="https://bigo47025.github.io/cover-letter-builder/">Live</a> · <a href="https://github.com/Bigo47025/cover-letter-builder">Code</a></sub></td>
+<td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/job-application-tracker/"><img src="assets/thumbs/job-application-tracker.jpg" width="220" alt="Job Application Tracker"></a><br><a href="https://bigo47025.github.io/job-application-tracker/"><b>Job Application Tracker</b></a><br><sub>Kanban for your job search: drag and drop, notes, contacts, follow-up reminders and response-rate stats.</sub><br><sub><a href="https://bigo47025.github.io/job-application-tracker/">Live</a> · <a href="https://github.com/Bigo47025/job-application-tracker">Code</a></sub></td>
+</tr>
 <tr>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/job-finder-extension/"><img src="assets/thumbs/job-finder-extension.jpg" width="220" alt="Job Finder Extension"></a><br><a href="https://bigo47025.github.io/job-finder-extension/"><b>Job Finder Extension</b></a><br><sub>Browser extension for Chrome, Edge and Firefox: on a job posting, one-click searches for similar jobs on the big boards.</sub><br><sub><a href="https://bigo47025.github.io/job-finder-extension/">Live</a> · <a href="https://github.com/Bigo47025/job-finder-extension">Code</a></sub></td>
 <td width="33%" valign="top" align="center"><a href="https://bigo47025.github.io/job-post-decoder/"><img src="assets/thumbs/job-post-decoder.jpg" width="220" alt="Job Post Decoder"></a><br><a href="https://bigo47025.github.io/job-post-decoder/"><b>Job Post Decoder</b></a><br><sub>Paste a job description: must-haves vs nice-to-haves, skills, keywords to mirror, things worth asking about, and pay.</sub><br><sub><a href="https://bigo47025.github.io/job-post-decoder/">Live</a> · <a href="https://github.com/Bigo47025/job-post-decoder">Code</a></sub></td>
