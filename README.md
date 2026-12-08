@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="James O'Hagan: browser games, everyday tools and generative art" width="100%">
+<img src="assets/banner.png" alt="Bigo47025: browser games, everyday tools and generative art" width="100%">
 
 <a href="#featured"><img alt="Live projects" src="https://img.shields.io/badge/Live_projects-41-7c5cbf?style=for-the-badge"></a>
 <a href="https://bigo47025.github.io/project-roadmap/"><img alt="Project roadmap" src="https://img.shields.io/badge/Project_roadmap-open-38bdf8?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-<img alt="Based in Greater Cincinnati" src="https://img.shields.io/badge/Greater_Cincinnati-c9a25a?style=for-the-badge">
 
 </div>
 
